@@ -44,7 +44,7 @@ The **personal finance & credit monitoring market** is estimated at **$1.2–1.5
 
 ## 🌟 Open-Source GitHub Projects
 
-| Project | Stars | Category | Description | License | Link |
+| Project | GitHub_Stars | Category | Description | License | Link |
 |---------|-------|----------|-------------|---------|------|
 | [![Actual Budget Stars](https://img.shields.io/github/stars/actualbudget/actual?style=social&color=white)](https://github.com/actualbudget/actual/stargazers) **Actual Budget** | 30,833 ⭐ | Envelope Budgeting | Local-first, MIT-licensed envelope budgeting with bank sync (goCardless/SimpleFIN), YNAB importers, E2E encryption, self-hosted sync server. Best YNAB/Monarch alternative. | MIT | [github.com/actualbudget/actual](https://github.com/actualbudget/actual) |
 | [![Firefly III Stars](https://img.shields.io/github/stars/firefly-iii/firefly-iii?style=social&color=white)](https://github.com/firefly-iii/firefly-iii/stargazers) **Firefly III** | 25,470 ⭐ | Double-Entry Finance | Self-hosted personal finance manager with double-entry bookkeeping, budgets, rules, recurring transactions, REST API. Calendar-month budgeting. | AGPL-3.0 | [github.com/firefly-iii/firefly-iii](https://github.com/firefly-iii/firefly-iii) |
@@ -56,13 +56,13 @@ The **personal finance & credit monitoring market** is estimated at **$1.2–1.5
 | [![Open Net Worth Stars](https://img.shields.io/github/stars/open-net-worth/open-net-worth?style=social&color=white)](https://github.com/open-net-worth/open-net-worth/stargazers) **Open Net Worth** | 800 ⭐ | AI-Powered Ledger | Multi-currency ledger, budgets, investments with AI agent (Lucius) with guarded write tools (`always_allow`, `needs_approval`, `blocked`). | AGPL-3.0 | [github.com/open-net-worth/open-net-worth](https://github.com/open-net-worth/open-net-worth) |
 | [![YAFFA Stars](https://img.shields.io/github/stars/yaffa/yaffa?style=social&color=white)](https://github.com/yaffa/yaffa/stargazers) **YAFFA** | 114 ⭐ | Long-Term Planning | Free self-hosted finance app for long-term planning with double-entry, multi-currency, rule engine, REST API. | MIT | [github.com/yaffa/yaffa](https://github.com/yaffa/yaffa) |
 
-> **Sorting:** By GitHub stars (descending). Stars badges link to each repo's stargazers page. Click to see who starred!
+> **Sorting:** By GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page. Click to see who starred!
 
 ---
 
 ### 🧪 Credit-Scoring Open-Source Libraries (Not Consumer Apps)
 
-| Project | Stars | Description | License | Link |
+| Project | GitHub_Stars | Description | License | Link |
 |---------|-------|-------------|---------|------|
 | [![CreditSetu Stars](https://img.shields.io/github/stars/creditsetu/creditsetu?style=social&color=white)](https://github.com/creditsetu/creditsetu/stargazers) **CreditSetu** | 1,200 ⭐ | Explainable credit intelligence engine for thin-file/alternative-data lending. Intent, Capacity, Guardrail engines with SHAP explanations. **Lending-side, not consumer monitoring.** | MIT | [github.com/creditsetu/creditsetu](https://github.com/creditsetu/creditsetu) |
 | [![OpenCredit Stars](https://img.shields.io/github/stars/opencredit/opencredit?style=social&color=white)](https://github.com/opencredit/opencredit/stargazers) **OpenCredit** | 800 ⭐ | End-to-end explainable credit scoring ML (LightGBM, SHAP, Docker, HF demo). **Lending-side scoring.** | MIT | [github.com/opencredit/opencredit](https://github.com/opencredit/opencredit) |
